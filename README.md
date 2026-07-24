@@ -13,9 +13,9 @@
 
 | # | 项目 | 简介 | 在线演示 | 源码 |
 |---|------|------|---------|------|
-| A | AI 简历优化助手 | 上传简历 + 目标岗位 JD，AI 输出诊断报告与改写建议 | [体验](https://www.coze.cn/s/uDvmEE73vhs/) | 待上传 |
-| B | 小红书爆款文案生成器 | 基于爆款笔记数据规律，一键生成标题 / 正文 / 标签 | [体验](https://www.coze.cn/s/uWU0A9YxSME/) | 待上传 |
-| C | 行业研究多 Agent 系统 | 提问者 / 专家 / 总结者多 Agent 协作，产出行业研究报告 | [体验](https://www.coze.cn/s/vA0OHs4rHUg/) | 待上传 |
+| A | AI 简历优化助手 | 上传简历 + 目标岗位 JD，AI 输出诊断报告与改写建议 | [体验](demos/demo-a-resume.html) | [resume-agent](https://github.com/Lijianpeng-Arch/resume-agent) |
+| B | 小红书爆款文案生成器 | 基于爆款笔记数据规律，一键生成标题 / 正文 / 标签 | [体验](demos/demo-b-xhs.html) | [xhs-copywriter-agent](https://github.com/Lijianpeng-Arch/xhs-copywriter-agent) |
+| C | 行业研究多 Agent 系统 | 数据/市场/竞品/用户/报告 5 Agent 串行+并行协作，产出行业研究报告 | [体验](demos/demo-c-research.html) | [industry-research-agent](https://github.com/Lijianpeng-Arch/industry-research-agent) |
 
 三个项目均为 **Python 标准库后端 + 原生前端 + MiniMax LLM API**，零框架依赖，一键启动。
 
