@@ -19,7 +19,7 @@
 
 三个项目均为 **Python 标准库后端 + 原生前端 + MiniMax LLM API**，零框架依赖，一键启动。
 
-- 作品集 PDF：https://www.coze.cn/s/AR9bQiX4WZU/
+- 作品集 PDF：[assets/_AIGC作品集-李建鹏-v6.pdf](assets/_AIGC作品集-李建鹏-v6.pdf)
 - 简历 PDF：[assets/李建鹏-2026届.pdf](assets/李建鹏-2026届.pdf)
 
 ## 技术特点
